@@ -1,4 +1,4 @@
-# User Stories
+# User Stories: User
 _v0.1_
 
 ## AI Detection
@@ -24,6 +24,8 @@ _v0.1_
 2. As a registered user, I want to see a history of my past discoveries so that I can revisit them at a later time.
 3. As a new user, I want to register with my email or phone number so that I can save my data and discoveries.
 4. As a user, I want to set my account to public or private so that I can decide whether to share my data/discoveries.
+# User Stories: Admin
+
 ## Admin actions
 1. As an admin, I want to access logs from the AI model so that I can make sure it stays accurate and retrain or improve it if necessary.
 2. As an admin, I want to access usage logs for uploads and detection so that I can see and understand usage trends.
