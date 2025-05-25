@@ -24,12 +24,14 @@ _v0.1_
 | 3   | As a registered user, I want to add other users as friends so that I can get notified anytime they make a new discovery.   | - Registered users can send, receive, accept, and deny friend requests<br>- Registered Users can view a list of pending and accepted friend requests<br>- Registered Users receive notifications when a friend makes a new discovery |
 | 4   | As a registered user, I want to be able to see the location where a post was taken.                                        | - Registered users can view the location associated with each post<br>- (Optional) Unregistered users may have limited or no access to location details                                                                              |
 ## Account Options
-1. As a registered user, I want to follow specific animals so that I get notified anytime one of them is discovered near me.
-2. As a registered user, I want to see a history of my past discoveries so that I can revisit them at a later time.
-3. As a new user, I want to register with my email or phone number so that I can save my data and discoveries.
-4. As a user, I want to set my account to public or private so that I can decide whether to share my data/discoveries.
-# User Stories: Admin
+| #   | User Story                                                                                                                | Acceptance Criteria                                                                                                                                       |
+| --- | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | As a registered user, I want to follow specific animals so that I get notified anytime one of them is discovered near me. | - Registered users can follow specific animals<br>- Users receive notifications when a followed animal is discovered near their location                  |
+| 2   | As a registered user, I want to see a history of my past discoveries so that I can revisit them at a later time.          | - The app stores all discoveries made by the user<br>- Users can view a list or timeline of their previous discoveries                                    |
+| 3   | As a new user, I want to register with my email or phone number so that I can save my data and discoveries.               | - New users can register using an email address or phone number<br>- Upon registration, the app creates an account for saving discoveries and preferences |
+| 4   | As a user, I want to set my account to public or private so that I can decide whether to share my data/discoveries.       | - Users can toggle account visibility between public and private<br>- Private accounts restrict others from viewing discoveries unless granted access     |
 
+# User Stories: Admin
 ## Admin actions
 1. As an admin, I want to access logs from the AI model so that I can make sure it stays accurate and retrain or improve it if necessary.
 2. As an admin, I want to access usage logs for uploads and detection so that I can see and understand usage trends.
