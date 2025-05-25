@@ -1,5 +1,5 @@
 # 1. User Stories: User
-_v0.1_
+_v0.2_
 
 ## 1.1 AI Detection
 | #   | User Story                                                                                   | Acceptance Criteria                                                                                                                                                                                                                                     |
@@ -33,5 +33,7 @@ _v0.1_
 
 # 2. User Stories: Admin
 ## 2.1 Admin actions
-1. As an admin, I want to access logs from the AI model so that I can make sure it stays accurate and retrain or improve it if necessary.
-2. As an admin, I want to access usage logs for uploads and detection so that I can see and understand usage trends.
+| #   | User Story                                                                                                                             | Acceptance Criteria                                                                                                                                                       |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | As an admin, I want to access logs from the AI model so that I can make sure it stays accurate and retrain or improve it if necessary. | - Admins can view AI model logs<br>- Admins can view statistics related to the AI model’s performance (e.g., confusion matrix, precision, accuracy, recall, etc.)         |
+| 2   | As an admin, I want to access usage logs for uploads and detection so that I can see and understand usage trends.                      | - Admins can view upload usage logs<br>- Admins can view Detection usage logs<br>- (Optional) Admins can view statistics on recent popular uploads or frequent detections |
