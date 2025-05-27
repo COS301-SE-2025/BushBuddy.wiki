@@ -1,3 +1,5 @@
+_v0.1_
+
 ## Scalability
 The system should be able to handle multiple concurrent users and detection requests.
 
