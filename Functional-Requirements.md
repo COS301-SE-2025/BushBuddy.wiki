@@ -1,4 +1,4 @@
-__v0.1__
+__v0.2__
 
 
 # FR1: Authentication and Authorisation
@@ -7,14 +7,12 @@ __v0.1__
 	- FR1.1.2: Users should be able to register with their phone number
 - FR1.2: Users should be able to log into their account
 - FR1.3: Users should be able to logout of their account
-
-
 # FR2: Account Management
 - FR2.1: Users should manage account settings
 	- FR2.1.1: Users should be able to switch their account between private/public
 	- FR2.1.2: Users should be able to toggle their Geolocation to On/Off
 - FR2.2: Users should be able to edit their credentials such as email, phone number or password
-- FR2.3: Users should be able to so users you sent them friend requests
+- FR2.3: Users should be able to see users that sent them friend requests
 - FR2.4: Users should be able to decline Friend Requests
 # FR3: Animal Identification
 - FR3.1: Users should be able to identify animals by using their camera
@@ -41,8 +39,11 @@ __v0.1__
 	- FR5.1.4: Users should be able to report unsafe posts
 - FR5.2: Users should be able to interact with other User profiles
 	- FR5.2.1: Users should be able to view other user profiles
-	- FR5.2.2: User profiles should only content if public settings are on
+	- FR5.2.2: User profiles should only show content if the user's profile is set to public
 	- FR5.2.3: Users should be able to send Friend Requests to other users
+- FR5.3: Users should control what is displayed on their posts
+	- FR5.3.1: If Geolocation should be shared
+	- FR5.3.2: Description of Posts
 # FR6: User Management
 - FR6.1: User details should be securely transmitted
 - FR6.2: User details should be Securely Stored
@@ -51,4 +52,21 @@ __v0.1__
 	- FR6.3.2: Prompted for Microphone access
 	- FR6.3.3: Prompted for Media Album access
 	- FR6.3.4: Prompted for Geolocation access 
-# FR7: Bestiary
+
+# FR7: Admin Functionalities
+- FR7.1: Admins should be able to view reported posts
+- FR7.2: Admins can delete posts deemed unsafe
+- FR7.3: Admins can view AI model performance statistics
+- FR7.4: Admins should be able to view usage statistics
+	- FR7.4.1: Uploads
+	- FR7.4.2: Animal Identifications
+- FR7.5: Admins should have normal user functionalities
+
+# FR8: AI Model Integration
+- FR8.1: The system should log AI model predictions and results
+- FR8.2: The system should display performance metrics of the model, like accuracy, precision and other related performance metrics
+
+# FR9: Notifications
+- FR9.1: Friend requests notifications
+- FR9.2: Notifications for animals being followed and spotted near the user
+- FR9.3: Notifications if a users post has been removed or delayed before postings
