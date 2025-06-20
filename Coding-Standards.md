@@ -1,0 +1,1 @@
+Stub for the coding standards document
