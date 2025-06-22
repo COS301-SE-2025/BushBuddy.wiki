@@ -9,9 +9,9 @@ This document outlines the coding standards and conventions used in the *AI Powe
 /root\
 │\
 ├── src/                         # Main source code\
-│   ├── backend/                 # Server-side code and application logic\
-│       ├── api/                 # API route handlers, controllers, and endpoints\
-│       └── utils/             # Frontend configuration file (e.g., Expo/React Native config)\
+│   *├── backend/                 # Server-side code and application logic\
+│      ** ├── api/                 # API route handlers, controllers, and endpoints\
+│      ** └── utils/             # Frontend configuration file (e.g., Expo/React Native config)\
 │\
 │   └── frontend/                # Client-side application (e.g., React)\
 │       ├── app/                 # Core application components and views\
