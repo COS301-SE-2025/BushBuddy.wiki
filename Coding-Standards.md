@@ -9,25 +9,25 @@ This document outlines the coding standards and conventions used in the *AI Powe
 /root  
 │  
 ├── src/                         # Main source code  
-│   *├── backend/                 # Server-side code and application logic*\ 
-│      * ├── api/                 # API route handlers, controllers, and endpoints*\
-│      * └── utils/             # Frontend configuration file (e.g., Expo/React Native config)*\
-│\
-│   └── frontend/                # Client-side application (e.g., React)\
-│       ├── app/                 # Core application components and views\
-│       ├── assets/              # Static files such as images, fonts, and icons\
+│   ├── backend/                 # Server-side code and application logic  
+│      ├── api/                 # API route handlers, controllers, and endpoints  
+│      └── utils/             # Frontend configuration file (e.g., Expo/React Native config)  
+│  
+│   └── frontend/                # Client-side application (e.g., React)  
+│       ├── app/                 # Core application components and views  
+│       ├── assets/              # Static files such as images, fonts, and icons  
 │       ├── hooks/               # Custom React hooks for shared logic\
-│       ├── scripts/             # Utility scripts or setup/initialization scripts\
-│       └── app.json             # Frontend configuration file (e.g., Expo/React Native config)\
-│\
-├── tests/                      # Unit and integration test cases for backend and frontend\
-│\
-├── docs/                       # Project documentation (architecture, setup guides, etc.)\
-│\
+│       ├── scripts/             # Utility scripts or setup/initialization scripts  
+│       └── app.json             # Frontend configuration file (e.g., Expo/React Native config)  
+│  
+├── tests/                      # Unit and integration test cases for backend and frontend  
+│  
+├── docs/                       # Project documentation (architecture, setup guides, etc.)  
+│  
 ├── config/                     # Configuration files (e.g., environment variables, service configs)\
-│\
-├── .gitignore                  # Specifies files and folders ignored by Git version control\
-└── README.md                   # Project overview, setup instructions, and usage guide\
+│  
+├── .gitignore                  # Specifies files and folders ignored by Git version control  
+└── README.md                   # Project overview, setup instructions, and usage guide  
 
 ## Naming Conventions
 - **Files and Folders**: PascalCase for main files and lowercase with hyphens or underscores for folders and not as relevant files (`ProfileScreen.js`, assets/`)
