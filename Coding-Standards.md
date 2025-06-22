@@ -8,7 +8,7 @@ This document outlines the coding standards and conventions used in the *AI Powe
 ## File Structure
 /root  
 │  
-├── src/                         # Main source code  
+├── src/              &nbsp           # Main source code  
 │   ├── backend/                 # Server-side code and application logic  
 │      ├── api/                 # API route handlers, controllers, and endpoints  
 │      └── utils/             # Frontend configuration file (e.g., Expo/React Native config)  
