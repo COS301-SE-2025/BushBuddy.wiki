@@ -6,12 +6,12 @@ Author: Raphael Rato*
 This document outlines the coding standards and conventions used in the *AI Powered African Wildlife Detection* project to ensure code uniformity, readability, maintainability, and overall software quality. It includes file structure, naming conventions, formatting guidelines, and tools used for code quality enforcement.
 
 ## File Structure
-/root
-│
-├── src/                         # Main source code
-│   ├── backend/                 # Server-side code and application logic
-│       ├── api/                 # API route handlers, controllers, and endpoints
-│       └── utils/             # Frontend configuration file (e.g., Expo/React Native config)
+/root\
+│\
+├── src/                         # Main source code\
+│   ├── backend/                 # Server-side code and application logic\
+│       ├── api/                 # API route handlers, controllers, and endpoints\
+│       └── utils/             # Frontend configuration file (e.g., Expo/React Native config)\
 │
 │   └── frontend/                # Client-side application (e.g., React)
 │       ├── app/                 # Core application components and views
