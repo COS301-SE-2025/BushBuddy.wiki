@@ -28,6 +28,7 @@ This document outlines the coding standards and conventions used in the *AI Powe
 │
 ├── .gitignore                  # Specifies files and folders ignored by Git version control
 └── README.md                   # Project overview, setup instructions, and usage guide
+
 ## Naming Conventions
 - **Files and Folders**: PascalCase for main files and lowercase with hyphens or underscores for folders and not as relevant files (`ProfileScreen.js`, assets/`)
 - **Classes**: PascalCase (e.g., `UserProfile`, `ShapeRenderer`)
@@ -55,7 +56,7 @@ This document outlines the coding standards and conventions used in the *AI Powe
 - Handle errors gracefully using exceptions or error codes.
 - Write unit tests for critical components.
 
-### AI Detection Integration
+## AI Detection Integration
 - Use RESTful APIs or WebSocket to communicate with the model server
 - Send image/text data in base64 or multipart-form format
 - Ensure all responses follow a consistent JSON schema:
@@ -74,18 +75,18 @@ This document outlines the coding standards and conventions used in the *AI Powe
 - Use Pull Requests (PRs) with peer reviews and CI checks
 - Tag releases using `vX.Y.Z` format
 
-### Testing Strategy
+## Testing Strategy
 - Frontend: `Jest`, `React Testing Library`
 - Backend: `Jest, or Pytest`
 - Integration tests for AI endpoints using mock model outputs
 - Use `.env.test` and CI scripts for automated tests
 
-### Security and Privacy
+## Security and Privacy
 - Validate and sanitize all user inputs
 - Use HTTPS and secure API keys
 - Apply rate limiting to detection endpoints
 
-### Review Cycle
+## Review Cycle
 - Update this document when:
     - Frameworks are upgraded
     - New coding conventions are adopted
