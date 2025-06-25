@@ -21,7 +21,7 @@
 
 ## Architectural Design and Patterns
 
-| App Domain    | Architectural Pattern           |
+| App Domains   | Architectural Pattern           |
 | ------------- | ------------------------------- |
 | Frontend      | MVC                             |
 | AI            | Event Driven and (strategy for toggle)|
