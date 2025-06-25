@@ -19,7 +19,13 @@
 | Scalability   | Horizontal Scale-out            |
 | Availability  | Replication                     |
 
-## Architectural Design and Patterns (TBD)
+## Architectural Design and Patterns
 
+| App Domain    | Architectural Pattern           |
+| ------------- | ------------------------------- |
+| Frontend      | MVC                             |
+| AI            | Event Driven and (strategy for toggle)|
+| Backend       | Micro services                  |
+| API           | API Gateway                     |
 
 ## Architectural Constraints (TBD)
