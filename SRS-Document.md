@@ -1,5 +1,28 @@
 *Version 2*
 
+# Introduction
+Our vision is an intuitive application for users to reliably identify African wild animals using an AI-powered image detection system
+Our mission is for our platform to promote awareness, education and appreciation for South African wildlife. We seek to cultivate a community of users who are inspired to explore local nature reserves and contribute to conservation efforts
+## Goals
+1.	Accurate animal identification
+Utilize an AI-powered image detection system that accurately identifies African wildlife species based on image and/or audio input.
+
+2.	Location-Based Insights
+Users can explore sightings by using an interactive map that allows real-time discovery and exploration of wildlife sightings.
+
+3.	Community and social engagement
+Provide a social platform where users can share sightings with friends and interact with others.
+
+4.	Gamification and exploration
+Encourage engagement and provide an educational platform using a gamified achievements and bestiary system.
+
+# User Characteristics
+Users of the BushBuddy application falls into 2 categories:
+1.	Normal users (general public)
+2.	Admins (Trusted individuals, responsible for content moderation)
+A normal user can further be defined as anybody who has a smartphone that meets the minimum requirements for the BushBuddy application and is interested in visiting nature reserves.
+
+
 # Functional Requirements
 
 ## FR1: Authentication and Authorisation
