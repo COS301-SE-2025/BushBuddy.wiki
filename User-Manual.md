@@ -1,7 +1,7 @@
 
 # 1. Home Screen
 
-![[Home Screen.jpg]]
+![Home Screen](https://github.com/user-attachments/assets/b57eb5c1-ef8e-4a8d-9d5c-023fc9a20d2d)
 
 **The Home screen**. This should be the first page you see after logging into the app.
 
@@ -23,3 +23,16 @@ This section has many actions relating to information about the animals the app 
 - Search: This Search Bar allows you to search for animals by name or Type
 - There is a filter selection based on Mammal type allowing you to limit the animals that appear in the bestiary for faster searching.
 - All of the Icons with animals can be pressed which will show additional information regarding the specific animal  
+
+
+
+# 2. Map
+
+![Map](https://github.com/user-attachments/assets/d835c7a5-45e5-4477-a0cf-9bcfebbaf453)
+
+
+This is the **Map Screen**. On this screen you can view all of the animals sightings near in with changeable distance, example within 10 kilometres from you from your current location (Radius based). 
+
+On the map there are **red pins** indicating an animal sighting. These pins are interactable, and when pressed will show you the post images as well as the post's description. If the opened pin is pressed, this will take you to the post in the Feed screen.
+
+
