@@ -20,6 +20,7 @@ Encourage engagement and provide an educational platform using a gamified achiev
 Users of the BushBuddy application falls into 2 categories:
 1.	Normal users (general public)
 2.	Admins (Trusted individuals, responsible for content moderation)
+
 A normal user can further be defined as anybody who has a smartphone that meets the minimum requirements for the BushBuddy application and is interested in visiting nature reserves.
 
 
