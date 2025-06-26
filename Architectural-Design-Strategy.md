@@ -19,7 +19,7 @@
 | Scalability   | Horizontal Scale-out            |
 | Availability  | Replication                     |
 
-## Architectural Design and Patterns
+## Architectural Design and Patterns (Still To Be Reviewed and Adjusted)
 
 | App Domains   | Architectural Pattern           |
 | ------------- | ------------------------------- |
