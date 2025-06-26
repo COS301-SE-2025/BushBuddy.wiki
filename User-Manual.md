@@ -67,3 +67,20 @@ Posts are also abled to be filtered based on numerous things, for example distan
 
 You can scroll down in the posts menu to view more posts. Posts can also be interacted with to open, view description, read comments, etc.
 Posts can also be saved to view later or shared with others.
+
+
+# 5. Profile
+
+![Profile Screen](https://github.com/user-attachments/assets/3c07190c-44eb-40b1-b661-fbba8c0ca2bd)
+
+This screen views your account on the app.
+
+In this screen
+- Activity statistics are displayed with the number of detections made, Contributions towards improving the AI model and Accuracy of contributions
+- Achievements: This displayed the number of you achievements collected. This can be interacted with to display all of the achievements including those not acquired yet.
+- Your profile can also be edited which includes edits such as
+	- Account Name
+	- Biography
+	- Profession
+	- etc
+- Settings: Account settings can also be accessed through this screen
