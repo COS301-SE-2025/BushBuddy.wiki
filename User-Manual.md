@@ -47,3 +47,23 @@ Once uploaded the app will returned a couple of options it thinks the sighting i
 There will also be a toggleable AI for Live Identification. This AI allows your to point your Camera towards animals and identify them in real time.
 
 # 4. Feed
+
+![Feed Screen](https://github.com/user-attachments/assets/979c847c-58a8-4fdc-845e-fd06495ca095)
+
+
+This is the Feed screen where are posts on the app can be viewed.
+
+## Actions
+### Search Bar
+
+This bar can be used to search for posts by name of the post, or accounts
+### Post type
+
+There are a couple of buttons which change the type of posts viewed when pressed, for example only showing carnivore, herbivore posts.
+### Filtering
+Posts are also abled to be filtered based on numerous things, for example distance from the you, friends posts, etc.
+
+### The Post
+
+You can scroll down in the posts menu to view more posts. Posts can also be interacted with to open, view description, read comments, etc.
+Posts can also be saved to view later or shared with others.
