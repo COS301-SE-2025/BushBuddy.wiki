@@ -35,4 +35,15 @@ This is the **Map Screen**. On this screen you can view all of the animals sight
 
 On the map there are **red pins** indicating an animal sighting. These pins are interactable, and when pressed will show you the post images as well as the post's description. If the opened pin is pressed, this will take you to the post in the Feed screen.
 
+# 3. Camera screen
 
+(Paste Image Here)
+
+This is one of the most important features of the app
+
+On this screen you can take a photo and upload it to the app
+Once uploaded the app will returned a couple of options it thinks the sighting is along with a certainty percentage. The returned information will be interactable and give you additional information about the identified animal
+
+There will also be a toggleable AI for Live Identification. This AI allows your to point your Camera towards animals and identify them in real time.
+
+# 4. Feed
