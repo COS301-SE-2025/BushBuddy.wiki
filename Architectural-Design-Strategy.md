@@ -19,6 +19,29 @@
 | Scalability   | Horizontal Scale-out            |
 | Availability  | Replication                     |
 
+### Reasoning:  
+- Reliability - Layered
+    - Since reliability requires an AI model with 99.5% accuracy, a layered approach is beneficial since the sytem is organised into layers.
+    These layers promote separation of concerns and limits dependencies between layers, in turn, making the debugging and testing easier
+    in isolation, further increasing the accuracy and reliability. Errors are contained which further simplifying their fixes
+
+- Security - TLS & Tokens
+    - TLS (Transport Layer Security)
+        - Provides encrypted communication between the user and the system, preventing aunauthorised interception.
+    - Tokens
+        - Used for authentication and authroisation, supporting role-based access control enforcing only permitted users access to 
+        certain data and functionality.
+
+- Performance: On-device inference (togglable)
+    - Allows for faster queries by decreasing latency cuased by data being transfered to and fro to the server and client. It also reduces load on the central servers and reduces QPS achieving the target of "≥ 200 QPS", preventing bottlenecks.
+
+- Scalability: Horizontal Scale-out
+    - By adding more computing resources (horizontal scale-out), when the demand increases (burst seasons), it allows the distrubution of the work load accross multiple instances increasing perfomace during said peak-seasons.
+
+- Availability: Replication
+    - Through replication, the creation of copies of the data and components allows for redundency preventing down-time since the copy took over from the failed component (whether its another server that takes over or a user's device)
+
+
 ## Architectural Design and Patterns (Still To Be Reviewed and Adjusted)
 
 | App Domains   | Architectural Pattern           |
@@ -27,7 +50,6 @@
 | AI            | Event Driven and (strategy for toggle)|
 | Backend       | Micro services                  |
 | API           | API Gateway                     |
-
 ## Architectural Constraints (TBD)
 
 # Technology Choices
