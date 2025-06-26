@@ -116,14 +116,12 @@ The system should have an accurate identification process to consistently make t
 ![image](https://github.com/user-attachments/assets/89a5272d-0fad-47c8-b8c7-d292dfc8f5bf)
 
 # Use-Case Diagrams
-## Account Options
-![image](https://github.com/user-attachments/assets/6f7b7112-4f6f-4321-81c3-523a3ca03e62)
 
 ## Animal Discovery
 ![image](https://github.com/user-attachments/assets/8c675c85-7ea5-455e-8517-9b2d01d8c9f8)
 
 ## Social Feed
-![image](https://github.com/user-attachments/assets/cc71d105-fc21-4ffa-a135-8ea0e0afd384)
+![Use Case Diagram1](https://github.com/user-attachments/assets/058def21-2d8a-4100-b835-6b8ca90247f5)
 
 # User Stories
 # 1. User Stories: User
