@@ -1,4 +1,4 @@
-*Version 1*
+*Version 2*
 
 # Functional Requirements
 
@@ -166,3 +166,131 @@ The system should have an accurate identification process to consistently make t
 | 1   | As an admin, I want to access logs from the AI model so that I can make sure it stays accurate and retrain or improve it if necessary.                    | - Admins can view AI model logs<br>- Admins can view statistics related to the AI model’s performance (e.g., confusion matrix, precision, accuracy, recall, etc.)         |
 | 2   | As an admin, I want to access usage logs for uploads and detection so that I can see and understand usage trends.                                         | - Admins can view upload usage logs<br>- Admins can view Detection usage logs<br>- (Optional) Admins can view statistics on recent popular uploads or frequent detections |
 | 3   | As an admin monitoring reported posts, I want to be able to remove posts that are unsafe, so that the locations of protected animals remain confidential. | - Admins can view a log/list of reported posts<br>- Admins can review reported content<br>- Admins can remove posts after reviewing them                                  |
+
+# Technology choices
+# Technology Choices
+
+The following technologies are the preferred technologies for this project, selected by the team:
+
+| **Use Case**             | **Technology (or Framework) options**                |
+|--------------------------|------------------------------------------------------|
+| **Frontend**             | React                                                |
+| **Backend**              | Node.js & Express or Spring Boot                     |
+| **Database**             | Firebase                                             |
+| **API**                  | REST or GraphQL                                      |
+| **Documentation**        | Doxygen, Overleaf, Markdown, Google Docs             |
+| **Version Control**      | Git, GitHub for repository hosting                   |
+| **Team Organization**    | GitHub Boards, Face-to-Face meetings, Discord        |
+| **Testing**              | Jest and Cypress                                     |
+| **Hosting**              | Vercel, AWS, GCP Cloud Services                      |
+| **AI**                   | Python using YOLOv5, TensorFlow, PyTorch             |
+| **CI/CD**                | GitHub Actions – GitGuardian, Build, Lint, Test, Deploy |
+| **IDE**                  | VSCode                                               |
+
+---
+
+## Frontend: React
+
+### Overview
+Development began with React Native for a mobile app, but shifted to React for a web-first approach due to flexibility and easier integration of web technologies.
+
+### Why We Switched from React Native to React
+- **Web-first focus:** Browser-based delivery better suits our needs.
+- **Simpler integration:** Better support for web APIs like camera and geolocation.
+- **Easier testing and deployment:** Standard tools simplify workflows.
+- **Better accessibility and reach:** Browser-based apps don't require installation.
+
+### Pros of Using React
+- Large ecosystem and community support
+- Component-based architecture
+- Fast rendering with virtual DOM
+- Seamless Firebase integration
+- Responsive design
+
+### Fit for Our System
+React enables a performant, modular web app for wildlife detection, supporting camera/audio/maps integration across devices.
+
+---
+
+## Backend: Node.js & Express
+
+### Overview
+Node.js with Express provides a fast, scalable backend environment suitable for real-time features and REST APIs.
+
+### Why We Chose Node.js & Express
+- **JavaScript across the stack:** Shared language simplifies development
+- **Non-blocking I/O:** Great for concurrent requests (e.g., live sightings)
+- **npm ecosystem:** Access to rich libraries and middleware
+- **RESTful API support:** Clean API structuring
+- **Fast development:** Lightweight and easy to deploy
+
+### Fit for Our System
+Ideal for real-time interactions, Firebase integration, user management, and notifications.
+
+---
+
+## Database: Firebase (Firestore / Realtime Database)
+
+### Overview
+Firebase is a serverless, NoSQL cloud database by Google offering real-time sync and offline support.
+
+### Pros
+- Real-time sync
+- Built-in auth and offline support
+- Scalable, serverless infrastructure
+- Secure with access rules
+
+### Fit for Our System
+Perfect for live wildlife updates and requires no server management.
+
+### Comparison Table
+
+| **Feature**          | **Firebase**                 | **PostgreSQL**             | **MongoDB**                   |
+|----------------------|------------------------------|-----------------------------|-------------------------------|
+| **Data model**       | NoSQL (document-based)       | Relational (tables/rows)    | NoSQL (document-based)        |
+| **Real-time**        | Native real-time sync        | Requires setup              | Requires change streams       |
+| **Offline support**  | Built-in                     | Custom implementation       | Partial (Realm/3rd party)     |
+| **Scalability**      | Auto-scalable (serverless)   | Manual configuration        | Built-in sharding             |
+| **Geospatial**       | GeoPoint support             | PostGIS extension           | Native geospatial support     |
+| **Ease of setup**    | Simple                       | More complex                | Medium                        |
+
+---
+
+## AI: YOLOv5, TensorFlow, PyTorch
+
+### Overview
+State-of-the-art tools for object detection and model training:
+
+1. **YOLOv5:** Real-time object detection
+2. **TensorFlow / PyTorch:** Deep learning model development
+
+### Pros
+- YOLOv5: Fast + accurate for mobile
+- TensorFlow: Deployment via TensorFlow.js/Lite
+- PyTorch: Excellent for prototyping
+- All have transfer learning support
+- Strong documentation and communities
+
+### Fit
+YOLOv5 supports real-time detection. TensorFlow or PyTorch will be selected based on performance and requirements for audio recognition.
+
+---
+
+## API: REST or GraphQL
+
+- **REST:** Simpler, stateless architecture
+- **GraphQL:** Query-specific data fetching
+
+The final choice depends on data needs, complexity, and team skills.
+
+---
+
+## Documentation, Version Control, Team Organization, Testing, Hosting
+
+Following industry-standard practices:
+
+- **Documentation:** Overleaf, Markdown, Doxygen, Google Docs  
+- **Version Control:** Git + GitHub  
+- **Team Organization:** GitHub Project Boards, Discord, face-to-face meetings  
+- **Testing:** Jest (unit), Cypress (end-to-end)  
+- **Hosting:** Vercel (frontend), AWS/GCP (backend & cloud services)
