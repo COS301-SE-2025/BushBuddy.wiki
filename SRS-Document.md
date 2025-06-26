@@ -167,7 +167,6 @@ The system should have an accurate identification process to consistently make t
 | 2   | As an admin, I want to access usage logs for uploads and detection so that I can see and understand usage trends.                                         | - Admins can view upload usage logs<br>- Admins can view Detection usage logs<br>- (Optional) Admins can view statistics on recent popular uploads or frequent detections |
 | 3   | As an admin monitoring reported posts, I want to be able to remove posts that are unsafe, so that the locations of protected animals remain confidential. | - Admins can view a log/list of reported posts<br>- Admins can review reported content<br>- Admins can remove posts after reviewing them                                  |
 
-# Technology choices
 # Technology Choices
 
 The following technologies are the preferred technologies for this project, selected by the team:
