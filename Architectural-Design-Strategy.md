@@ -2,12 +2,12 @@
 
 | #   | Requirement   | Why it matters?                                                                   | Expected Quantities             |
 | --- | ------------- | --------------------------------------------------------------------------------- | ------------------------------- |
-| 1   | Reliability   | Animals need to be correctly identified by the AI as often as possible            | 99.5% accuracy                  |
-| 2   | Security      | Protect user data, protect endangered animals,                                    | roll-based access control       |
-| 3   | Performance   | Allow user to get result as quick as possible, allow for sufficient amount of QPS | ≥ 200 QPS                       |
-| 4   | Scalability   | Handle burst seasons such as holiday seasons (December, and summer in general)    | 25 requests per second          |
-| 5   | Availability  | Detection should be available anywhere, Users should experience minimal downtime  | on-device detection, 99% uptime |
-| 6   | Extensibility | Allow for new features and animals to be added easily                             | N/A                             |
+| Q1   | Reliability   | Animals need to be correctly identified by the AI as often as possible            | 99.5% accuracy                  |
+| Q2   | Security      | Protect user data, protect endangered animals,                                    | roll-based access control       |
+| Q3   | Performance   | Allow user to get result as quick as possible, allow for sufficient amount of QPS | ≥ 200 QPS                       |
+| Q4   | Scalability   | Handle burst seasons such as holiday seasons (December, and summer in general)    | 25 requests per second          |
+| Q5   | Availability  | Detection should be available anywhere, Users should experience minimal downtime  | on-device detection, 99% uptime |
+| Q6   | Extensibility | Allow for new features and animals to be added easily                             | N/A                             |
 
 ## Architectural Strategies (Still To Be Reviewed and Adjusted)
 
