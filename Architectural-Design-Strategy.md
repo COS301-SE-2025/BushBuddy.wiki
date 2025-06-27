@@ -50,7 +50,17 @@
 | AI            | Event Driven and (strategy for toggle)|
 | Backend       | Micro services                  |
 | API           | API Gateway                     |
-## Architectural Constraints (TBD)
+## Architectural Constraints
+
+### Technical constraints
+•	iNaturalist (Images) and Xeno-canto (Audio) datasets must be used for training the animal identification model
+•	The system must adhere to the above-mentioned functional and quality requirements.
+### Business constraints
+•	Free and open-source services must be used as much as possible for cloud hosting, 3rd party services, etc.
+•	A strict timeline must be followed to ensure in-time product delivery for demonstration sessions.
+### Security constraints
+•	Special attention must be given to protecting and obscuring the location data of species that are endangered and/or vulnerable to poaching to prevent malicious exploitation of the system.
+
 
 # Technology Choices
 
