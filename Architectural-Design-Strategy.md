@@ -122,20 +122,37 @@ Node.js with Express provides a fast, scalable backend environment suitable for 
 Ideal for real-time interactions, Firebase integration, user management, and notifications.
 
 ---
+## Database
 
-## Database: Firebase (Firestore / Realtime Database)
+### PostgreSQL
+#### Overview
+PostgreSQL is a powerful, open-source object-relational database system with a strong reputation
+for reliability, feature robustness, and performance.
+#### Pros
+• ACID compliance ensuring data integrity and reliability
+• Excellent for structured data with complex relationships
+• Strong support for geographic data types and operations
+• Mature, enterprise-ready technology with extensive documentation
+• Highly extensible with custom data types and functions
+#### Fit
+PostgreSQL's support for geographic data types makes it particularly well-suited for our
+geolocation mapping features. Its robust transaction support will ensure data integrity when
+handling concurrent user operations and sightings records.
 
-### Overview
-Firebase is a serverless, NoSQL cloud database by Google offering real-time sync and offline support.
-
-### Pros
-- Real-time sync
-- Built-in auth and offline support
-- Scalable, serverless infrastructure
-- Secure with access rules
-
-### Fit for Our System
-Perfect for live wildlife updates and requires no server management.
+### MongoDB
+#### Overview
+MongoDB is a document-oriented NoSQL database designed for scalability and
+developer agility, storing data in flexible, JSON-like documents.
+#### Pros
+• Schema flexibility ideal for evolving data structures
+• Horizontal scaling capabilities for growing user bases
+• Native support for geospatial data
+• High performance for read-heavy workloads
+• JSON-like document model aligns well with JavaScript frontend
+#### Fit
+MongoDB would be beneficial for our system due to its flexibility in handling varied wildlife data
+formats and its strong geospatial capabilities for mapping sightings. It also offers excellent
+performance for the read-heavy operations typical of our application.
 
 ### Comparison Table
 
