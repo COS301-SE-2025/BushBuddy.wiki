@@ -1,6 +1,6 @@
 ## Architectural Quality Requirements
 
-| #   | Requirement   | Why it matters?                                                                   | Expected Quantities             |
+| #   | Requirement   | Reasoning                                                                   | Expected Quantities             |
 | --- | ------------- | --------------------------------------------------------------------------------- | ------------------------------- |
 | Q1   | Reliability   | Animals need to be correctly identified by the AI as often as possible            | 99.5% accuracy                  |
 | Q2   | Security      | Protect user data, protect endangered animals,                                    | roll-based access control       |
@@ -9,7 +9,7 @@
 | Q5   | Availability  | Detection should be available anywhere, Users should experience minimal downtime  | on-device detection, 99% uptime |
 | Q6   | Extensibility | Allow for new features and animals to be added easily                             | N/A                             |
 
-## Architectural Strategies (Still To Be Reviewed and Adjusted)
+## Architectural Strategies
 
 | Requirement   | Architectural Strategies        |
 | ------------- | ------------------------------- |
@@ -42,7 +42,7 @@
     - Through replication, the creation of copies of the data and components allows for redundancy preventing down-time since the copy took over from the failed component (whether its another server that takes over or a user's device)
 
 
-## Architectural Design and Patterns (Still To Be Reviewed and Adjusted)
+## Architectural Design and Patterns
 
 | App Domains   | Architectural Pattern           |
 | ------------- | ------------------------------- |
@@ -50,6 +50,25 @@
 | AI            | Event Driven and (strategy for toggle)|
 | Backend       | Micro services                  |
 | API           | API Gateway                     |
+
+### Reasoning:
+- #### Frontend – MVC
+    - MVC ensures the interface, state management, and logic are separated. This makes the system easier to test and maintain, which improves **reliability** because issues in the UI won’t affect the detection logic.  
+    - The clean separation also supports **extensibility**: new features like maps, sightings feeds, or moderation dashboards can be added without rewriting the entire app.  
+    - This works well with React, where components naturally represent Views and logic can be handled in Controllers or custom hooks.
+- #### AI – Event-Driven + Strategy (Performance, Scalability, Availability)  
+    - An **event-driven approach** means every detection (image/audio) is queued for processing. This makes it easier to handle bursts of requests because the system can process them as resources become available, which supports **scalability** during peak seasons.  
+    - The **strategy pattern** allows toggling between on-device inference (fast, private, works offline) and cloud inference (more powerful, centralized). This improves **performance** by reducing latency when running locally, and it supports **availability** by allowing users to keep detecting animals even if the server is down or connectivity is poor.
+
+- #### Backend – Microservices
+    - Splitting the backend into small, independent services improves **scalability** because the most demanding services (like inference) can be scaled without affecting others.  
+    - This also improves **availability** since if one service fails (like notifications), the rest of the system still functions.  
+    - Microservices also make the app more **extensible** by allowing new detection services, data pipelines, or APIs to be added without disrupting existing ones.
+
+- #### API – API Gateway 
+    - An API gateway provides a single entry point to the system, simplifying **security** with TLS encryption and token-based access control. It ensures that only authorized users can access sensitive data like the locations of endangered species.
+    - The gateway makes the system more **extensible** because new APIs or versions can be introduced behind it without breaking existing clients.
+
 ## Architectural Constraints
 
 ### Technical constraints
