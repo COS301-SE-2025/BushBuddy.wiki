@@ -80,6 +80,8 @@
 ### Security constraints
 •	Special attention must be given to protecting and obscuring the location data of species that are endangered and/or vulnerable to poaching to prevent malicious exploitation of the system.
 
+## Architecture Diagram
+![architecture](https://github.com/user-attachments/assets/4c8b178c-2afd-4a1b-be5b-2d704d5445d2)
 
 # Technology Choices
 
