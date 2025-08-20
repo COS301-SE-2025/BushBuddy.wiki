@@ -1,4 +1,5 @@
 # Deployment Model
+![deployment](https://github.com/user-attachments/assets/ae9cf9ec-f8d2-4289-9042-01c2f21636e1)
 
 ## Overview
 
