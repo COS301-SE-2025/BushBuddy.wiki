@@ -56,7 +56,8 @@
     - MVC ensures the interface, state management, and logic are separated. This makes the system easier to test and maintain, which improves **reliability** because issues in the UI won’t affect the detection logic.  
     - The clean separation also supports **extensibility**: new features like maps, sightings feeds, or moderation dashboards can be added without rewriting the entire app.  
     - This works well with React, where components naturally represent Views and logic can be handled in Controllers or custom hooks.
-- #### AI – Event-Driven + Strategy (Performance, Scalability, Availability)  
+
+- #### AI – Event-Driven + Strategy
     - An **event-driven approach** means every detection (image/audio) is queued for processing. This makes it easier to handle bursts of requests because the system can process them as resources become available, which supports **scalability** during peak seasons.  
     - The **strategy pattern** allows toggling between on-device inference (fast, private, works offline) and cloud inference (more powerful, centralized). This improves **performance** by reducing latency when running locally, and it supports **availability** by allowing users to keep detecting animals even if the server is down or connectivity is poor.
 
