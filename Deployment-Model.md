@@ -1,8 +1,9 @@
 # Deployment Model
-![deployment](https://github.com/user-attachments/assets/ae9cf9ec-f8d2-4289-9042-01c2f21636e1)
+<img width="1024" height="768" alt="DeploymentModel_Final" src="https://github.com/user-attachments/assets/a347772f-71ed-4d49-9866-0f27cf82a8cd" />
+
 
 ## Overview
-
+![alt](url)
 Our Wildlife Detection System employs a **blue/green deployment topology** utilizing **Render** as the primary cloud platform to ensure zero-downtime deployments and rapid rollback capabilities. The system is architected as containerized microservices with Render's native deployment capabilities, providing scalable and maintainable infrastructure for wildlife detection and monitoring.
 
 ## Target Environment
