@@ -3,7 +3,7 @@
 
 
 ## Overview
-![alt](url)
+
 Our Wildlife Detection System employs a **blue/green deployment topology** utilizing **Render** as the primary cloud platform to ensure zero-downtime deployments and rapid rollback capabilities. The system is architected as containerized microservices with Render's native deployment capabilities, providing scalable and maintainable infrastructure for wildlife detection and monitoring.
 
 ## Target Environment
